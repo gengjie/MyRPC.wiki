@@ -1,5 +1,5 @@
-Welcome to the myrpc wiki!
---myrpc is a toy lightweight RPC framwork, which is used to validata how to implement a rpc framework.
+# Welcome to the myrpc wiki!
+## myrpc is a simple lightweight RPC framwork for python language, which is used to validata how to implement a rpc framework in python.
 
 --Usage for myrpc:
 
