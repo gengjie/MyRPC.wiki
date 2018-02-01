@@ -3,8 +3,8 @@
 
 ### Usage for myrpc:
 
-1. start myrpc registry center:
-2. service provider:
+1. **start myrpc registry center:**
+2. **service provider:**
 ```python
 class HelloService:
     name = "hello_service"
@@ -15,7 +15,7 @@ class HelloService:
 service_broker = ServiceBroker("tcp://localhost:9999", 7777)
 service_broker.publish(HelloService, HelloService.say_hello)
 ```
-3. service consumer:
+3. **service consumer:**
 ```python
 rpc = RpcProxy(config={"registry_uri":"tcp://localhost:9999"})
 rpc.hello_service.say_hello('foobar')
